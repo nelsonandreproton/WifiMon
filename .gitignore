@@ -1,0 +1,19 @@
+# Ambiente virtual
+wifi_env/
+
+# Dados e logs
+*.csv
+*.log
+*.lock
+
+# Launcher com credenciais
+launcher.pyw
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
