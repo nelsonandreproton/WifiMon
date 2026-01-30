@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist /FI \"IMAGENAME eq python.exe\" /FO CSV)",
+      "Bash(wmic process where \"name=''python.exe''\" get processid,commandline)",
+      "Bash(wmic process where \"name=''pythonw.exe''\" get processid,commandline)",
+      "Bash(wifi_env\\\\Scripts\\\\python.exe:*)",
+      "Bash(\"C:/DEV/WifiMon/wifi_env/Scripts/python.exe\" test_telegram.py)",
+      "Bash(cmd //c start_wifi_monitor.bat)",
+      "Bash(cmd.exe /c \"C:\\\\DEV\\\\WifiMon\\\\start_wifi_monitor.bat\")",
+      "Bash(cmd.exe /c \"tasklist /FI \"\"IMAGENAME eq pythonw.exe\"\" /FO TABLE\")",
+      "Bash(cmd.exe /c \"taskkill /F /IM pythonw.exe 2>nul & taskkill /F /IM python.exe 2>nul & echo Processos terminados\")",
+      "Bash(powershell.exe -Command \"Get-Process | Where-Object {$_ProcessName -like ''*python*''} | Select-Object Id, ProcessName, Path\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Name pythonw -Force -ErrorAction SilentlyContinue; Stop-Process -Name python -Force -ErrorAction SilentlyContinue; Write-Host ''Processos Python terminados''\")",
+      "Bash(powershell.exe -Command \"Get-Process pythonw -ErrorAction SilentlyContinue | Format-Table Id,ProcessName,StartTime\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 42508 -Force; Write-Host ''Processo 42508 terminado''\")",
+      "Bash(powershell.exe -Command \"Start-Process ''C:\\\\DEV\\\\WifiMon\\\\wifi_env\\\\Scripts\\\\pythonw.exe'' -ArgumentList ''C:\\\\DEV\\\\WifiMon\\\\launcher.pyw'' -WindowStyle Hidden\")",
+      "Bash(powershell.exe -Command \"Get-Process pythonw | Format-Table Id,StartTime\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
